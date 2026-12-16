@@ -1,0 +1,153 @@
+{
+ "summary": {
+  "tem-focus-stig": {
+   "mean": 99.3,
+   "success": 1.0
+  },
+  "corrector-ronch": {
+   "mean": 100,
+   "success": 1.0
+  },
+  "leaderboard": 99.7
+ },
+ "episodes": [
+  {
+   "task": "tem-focus-stig",
+   "seed": 1,
+   "score": 99,
+   "success": true,
+   "used": 8,
+   "seconds": 10.2,
+   "error": null,
+   "metrics": {
+    "score": 99,
+    "phase_error": 0.045,
+    "df_err_nm": 0,
+    "A1_true_nm": 0.27,
+    "dose": 0,
+    "success": true
+   }
+  },
+  {
+   "task": "tem-focus-stig",
+   "seed": 2,
+   "score": 100,
+   "success": true,
+   "used": 10,
+   "seconds": 11.3,
+   "error": null,
+   "metrics": {
+    "score": 100,
+    "phase_error": 0.018,
+    "df_err_nm": 0,
+    "A1_true_nm": 0.11,
+    "dose": 0,
+    "success": true
+   }
+  },
+  {
+   "task": "tem-focus-stig",
+   "seed": 3,
+   "score": 99,
+   "success": true,
+   "used": 10,
+   "seconds": 8.0,
+   "error": null,
+   "metrics": {
+    "score": 99,
+    "phase_error": 0.032,
+    "df_err_nm": 0,
+    "A1_true_nm": 0.19,
+    "dose": 0,
+    "success": true
+   }
+  },
+  {
+   "task": "corrector-ronch",
+   "seed": 1,
+   "score": 100,
+   "success": true,
+   "used": 75,
+   "seconds": 116.4,
+   "error": null,
+   "metrics": {
+    "score": 100,
+    "phase_error": 0.57,
+    "flat_mrad": 37.7,
+    "phase_C1": 0.29,
+    "phase_A1": 0.43,
+    "phase_B2": 0.11,
+    "phase_A2": 0.09,
+    "phase_C3": 0.23,
+    "phase_A3": 0.11,
+    "C1_nm": -0.2,
+    "C3_um": 0.36,
+    "A1_nm": 0.3,
+    "B2_nm": 1,
+    "A2_nm": 3,
+    "A3_um": 0.17,
+    "dose": 0,
+    "success": true,
+    "verdict": "Excellent \u2713"
+   }
+  },
+  {
+   "task": "corrector-ronch",
+   "seed": 2,
+   "score": 100,
+   "success": true,
+   "used": 75,
+   "seconds": 109.1,
+   "error": null,
+   "metrics": {
+    "score": 100,
+    "phase_error": 0.82,
+    "flat_mrad": 33.7,
+    "phase_C1": 0.65,
+    "phase_A1": 0.23,
+    "phase_B2": 0.2,
+    "phase_A2": 0.03,
+    "phase_C3": 0.31,
+    "phase_A3": 0.11,
+    "C1_nm": -0.45,
+    "C3_um": 0.47,
+    "A1_nm": 0.2,
+    "B2_nm": 2,
+    "A2_nm": 1,
+    "A3_um": 0.17,
+    "dose": 0,
+    "success": true,
+    "verdict": "Excellent \u2713"
+   }
+  },
+  {
+   "task": "corrector-ronch",
+   "seed": 3,
+   "score": 100,
+   "success": true,
+   "used": 75,
+   "seconds": 103.9,
+   "error": null,
+   "metrics": {
+    "score": 100,
+    "phase_error": 0.89,
+    "flat_mrad": 31.7,
+    "phase_C1": 0.47,
+    "phase_A1": 0.39,
+    "phase_B2": 0.29,
+    "phase_A2": 0.04,
+    "phase_C3": 0.26,
+    "phase_A3": 0.11,
+    "C1_nm": -0.33,
+    "C3_um": 0.4,
+    "A1_nm": 0.3,
+    "B2_nm": 3,
+    "A2_nm": 1,
+    "A3_um": 0.16,
+    "dose": 0,
+    "success": true,
+    "verdict": "Excellent \u2713"
+   }
+  }
+ ]
+}
